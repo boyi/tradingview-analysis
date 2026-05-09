@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.DS_Store
+*.egg-info/
+build/
+dist/
+
+# Local data
+data/raw/
+data/metadata.db
+data/analyses/
+data/cache/
+.tva-state/
